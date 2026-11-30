@@ -1,0 +1,6 @@
+{
+  "variants": {
+    "awakened=false": { "model": "thewatcher:block/cursed_sanctuary" },
+    "awakened=true": { "model": "thewatcher:block/cursed_sanctuary_awakened" }
+  }
+}
