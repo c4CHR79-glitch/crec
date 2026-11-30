@@ -33,7 +33,7 @@ public final class HorrorEvents {
             if (random.nextInt(2400) == 0) {
                 BlockPos pos = player.blockPosition();
 
-                level.playSound(null, pos, SoundEvents.AMBIENT_CAVE.value(),
+                level.playSound(null, pos, SoundEvents.AMBIENT_CAVE.value(), SoundSource.AMBIENT, 0.75F, 0.75F + random.nextFloat() * 0.5F);
                         SoundSource.AMBIENT, 0.75F,
                         0.75F + random.nextFloat() * 0.5F);
 
