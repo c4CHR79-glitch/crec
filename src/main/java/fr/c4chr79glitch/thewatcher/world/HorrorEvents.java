@@ -29,7 +29,6 @@ public final class HorrorEvents {
         boolean night = dayTime >= 13000L && dayTime < 23000L;
 
         for (Player player : level.players()) {
-           
             // Harmless hallucinations
             if (random.nextInt(2400) == 0) {
                 BlockPos pos = player.blockPosition();
@@ -73,3 +72,4 @@ public final class HorrorEvents {
         }
     }
 }
+
